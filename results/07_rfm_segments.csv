@@ -1,0 +1,6 @@
+segment,customers,avg_recency_days,avg_spend,revenue_share_pct
+1 Loyal big spenders,2467,266.0,339.0,5.4
+2 New big spenders,5461,107.0,400.0,14.2
+3 At risk (high value),21738,413.0,264.0,37.3
+"4 Recent, low value",39844,168.0,129.0,33.3
+"5 Lost, low value",23847,413.0,64.0,9.9

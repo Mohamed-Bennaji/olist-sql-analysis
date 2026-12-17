@@ -1,0 +1,5 @@
+payment_type,orders,pct_orders,avg_installments,avg_value
+credit_card,76505,76.9,3.5,163.0
+boleto,19784,19.9,1.0,145.0
+voucher,3866,3.9,1.0,66.0
+debit_card,1528,1.5,1.0,143.0

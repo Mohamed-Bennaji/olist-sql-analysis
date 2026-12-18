@@ -3,7 +3,11 @@
 **Why do customers of a Brazilian marketplace leave bad reviews, and why don't they come back?**
 An end-to-end SQL project on ~100,000 real orders (2016–2018) from Olist, using CTEs, window functions, cohort analysis and RFM segmentation.
 
-*Author: Mohamed Bennaji · Video walkthrough on YouTube: [Analyst to AI](https://www.youtube.com/@AnalysttoAI)*
+*Author: Mohamed Bennaji · Channel: [Analyst to AI](https://www.youtube.com/@AnalysttoAI)*
+
+### ▶ Watch the 9-minute video walkthrough
+
+[![Real SQL Project: Why Customers Leave Bad Reviews (100K Orders)](https://img.youtube.com/vi/VuQy1TKcB2w/hqdefault.jpg)](https://youtu.be/VuQy1TKcB2w)
 
 ---
 
